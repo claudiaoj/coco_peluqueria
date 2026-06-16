@@ -8,6 +8,13 @@
 
 body {
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
 }
 
 .container {
@@ -74,10 +81,112 @@ body {
     display: none;
 }
 
-h1 {
-    margin: 30px 20px;
+/* ── FOOTER ── */
+footer {
+    background: linear-gradient(90deg, #ffffff 0%, #f06292 70%);
+    padding: 20px;
+    text-align: center;
 }
 
+footer p {
+    color: #ffffff;
+    font-size: 14px;
+    text-shadow: 0px 1px 3px rgba(180, 0, 80, 0.4);
+    margin: 5px 0;
+}
+
+/* ── FORMULARIO CONTACTO ── */
+section {
+    padding: 40px 20px;
+}
+
+section h2 {
+    text-align: center;
+    color: #ad1457;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+fieldset {
+    border: 2px solid #f06292;
+    border-radius: 12px;
+    padding: 30px;
+    background-color: #fff0f5;
+}
+
+legend {
+    font-size: 16px;
+    font-weight: bold;
+    color: #ad1457;
+    padding: 0 10px;
+    text-transform: uppercase;
+}
+
+fieldset div {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #ad1457;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #f48fb1;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    background-color: #ffffff;
+    transition: border 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+textarea:focus {
+    border-color: #f06292;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #f48fb1, #f06292);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+input[type="submit"]:hover {
+    opacity: 0.9;
+}
+
+h1 {
+    margin: 30px 20px;
+    color: #ad1457;
+}
+
+/* ── RESPONSIVE ── */
 @media(max-width: 991px) {
     .content {
         min-height: auto;
@@ -119,5 +228,9 @@ h1 {
 
     #menu:checked ~ .navbar {
         display: block;
+    }
+
+    fieldset {
+        padding: 20px 15px;
     }
 }
